@@ -43,10 +43,10 @@ while 1:
             "13": "УгадайЧисло"
             "14": "ЧтоЗаПокемон"
             "15": "Шифрование"
-        num = input ("Enter module number (1-15): ").strip()
-        if num in modules:
-            importlib.import_module(modules[num])
-        else:
-            print ("Invalid module number.")
+            num = input ("Enter module number (1-15): ").strip()
+            if num in modules:
+                importlib.import_module(modules[num])
+            else:
+                print ("Invalid module number.")
     else:
         print("Invalid choice. Try again.")
