@@ -27,9 +27,25 @@ while 1:
     elif user_choice == '2':
         print("Bye!")
     elif user_choice =='3':
+        modules = {
+            "1": "БыкиИкоровы"
+            "2": "ГенераторПаролей"
+            "3": "ГенераторСлучайныхЧисел"
+            "4": "ИграВикторина"
+            "5": "ИнформацияОстране"
+            "6": "КаменьНожницыБумага"
+            "7": "Крестики-Нолики"
+            "8": "Русско-английскийПереводчик"
+            "9": "СлучайнаяЦитата"
+            "10": "СлучайнаяШуткаОпрограммистах"
+            "11": "СлучайныйСовет"
+            "12": "СлучайныйФакт"
+            "13": "УгадайЧисло"
+            "14": "ЧтоЗаПокемон"
+            "15": "Шифрование"
         num = input ("Enter module number (1-15): ").strip()
-        if num in {str(i) for i in range (1,16)}:
-            importlib.import_module(num)
+        if num in modules:
+            importlib.import_module(modules[num])
         else:
             print ("Invalid module number.")
     else:
